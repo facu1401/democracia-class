@@ -251,7 +251,7 @@ body {
     color: var(--senyera-groc);
     padding: 5px 14px;
     border-radius: 99px;
-    font-size: 0.78rem;
+    
     font-weight: 700;
     margin-bottom: 16px;
     letter-spacing: 0.3px;
@@ -356,13 +356,11 @@ body {
 .mc-title {
     font-family: 'Baloo 2', cursive;
     font-weight: 700;
-    font-size: 1rem;
     color: var(--blau-fosc);
     margin-bottom: 5px;
 }
 
 .mc-desc {
-    font-size: 0.78rem;
     color: var(--text-suau);
     line-height: 1.45;
 }
@@ -483,7 +481,7 @@ body {
     color: white;
     padding: 3px 12px;
     border-radius: 99px;
-    font-size: 0.78rem;
+
     font-weight: 700;
     margin: 2px 3px;
 }
@@ -644,7 +642,7 @@ body {
 }
 
 .pyr-level p {
-    font-size: 0.78rem;
+    
     opacity: 0.85;
 }
 
@@ -654,7 +652,7 @@ body {
     padding: 4px 12px;
     border-radius: 99px;
     font-weight: 800;
-    font-size: 0.78rem;
+
     white-space: nowrap;
 }
 
@@ -946,7 +944,7 @@ body {
     align-items: center;
     justify-content: center;
     font-weight: 800;
-    font-size: 0.78rem;
+  
     color: #aaa;
     transition: all 0.3s;
     flex-shrink: 0;
@@ -1040,7 +1038,7 @@ body {
     align-items: center;
     justify-content: center;
     font-weight: 900;
-    font-size: 0.78rem;
+   
     flex-shrink: 0;
     transition: all 0.2s;
 }
@@ -1393,7 +1391,7 @@ body {
     background: var(--bg);
     border: 2px solid var(--border);
     font-weight: 700;
-    font-size: 0.78rem;
+  
     transition: all 0.2s;
 }
 

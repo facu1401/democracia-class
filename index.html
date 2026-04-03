@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Democràcia i Organització Política · 5è Primària · Catalunya</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div id="topbar">
+  <div class="topbar-inner">
+    <div class="tb-logo">
+      <div class="senyera-strip">
+        <div class="s1"></div><div class="s2"></div><div class="s3"></div>
+        <div class="s4"></div><div class="s5"></div>
+      </div>
+      Democràcia i Territori · 5è
+    </div>
+    <div class="tb-progress">
+      <div class="tb-bar-wrap"><div class="tb-bar-fill" id="g-bar"></div></div>
+      <div class="tb-stars">⭐ <span id="g-stars">0</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- TABS -->
+<div id="tabs-bar">
+  <div class="tabs-inner">
+    <button class="tab-btn active" id="tab-home" onclick="go('home')"><span class="t-icon">🏠</span> Inici</button>
+    <button class="tab-btn" id="tab-l1" onclick="go('l1')"><span class="t-icon">🗳️</span> Democràcia</button>
+    <button class="tab-btn" id="tab-l2" onclick="go('l2')"><span class="t-icon">📜</span> Constitució</button>
+    <button class="tab-btn" id="tab-l3" onclick="go('l3')"><span class="t-icon">🗺️</span> Territori</button>
+    <button class="tab-btn" id="tab-l4" onclick="go('l4')"><span class="t-icon">🌟</span> Catalunya</button>
+    <button class="tab-btn" id="tab-l5" onclick="go('l5')"><span class="t-icon">🇪🇺</span> Europa</button>
+    <button class="tab-btn" id="tab-quiz" onclick="go('quiz')"><span class="t-icon">🎮</span> Joc</button>
+  </div>
+</div>
+
+<!-- MAIN -->
+<div id="main">
+
+<!-- ════ HOME ════ -->
+<div class="screen active" id="screen-home">
+
+  <div class="hero">
+    <div class="hero-badge">📚 Coneixement del Medi Social · 5è Primària</div>
+    <h1>Democràcia i Organització<br>Política de Catalunya</h1>
+    <p>Aprèn qui ens governa, com s'organitza el nostre territori i quin lloc ocupa Catalunya dins d'Espanya i la Unió Europea. Continguts alineats amb el currículum oficial.</p>
+    <div class="normativa-chips">
+      <span class="norm-chip">📋 Decret 175/2022 · Generalitat de Catalunya</span>
+      <span class="norm-chip">📋 Reial Decret 157/2022 · Govern d'Espanya</span>
+      <span class="norm-chip">📋 LOMLOE 2020</span>
+    </div>
+    <button class="hero-cta" onclick="go('l1')">🚀 Comencem!</button>
+  </div>
+
+  <div class="source-box" style="margin-bottom:22px">
+    <span class="sb-icon">📖</span>
+    <p>Aquest mòdul cobreix els <strong>sabers del bloc "Societats i Territoris"</strong> del 5è-6è cicle, específicament: <em>«Identificació dels fonaments i principis per a l'organització política i gestió del territori de l'Estat espanyol»</em> i <em>«Reconeixement de l'organització política, les principals entitats polítiques i administratives de l'entorn local, autonòmic i nacional»</em> — Decret 175/2022, DOGC núm. 8762.</p>
+  </div>
+
+  <div class="modules-grid">
+    <div class="module-card" style="--accent:#1B4F8A" onclick="go('l1')">
+      <div class="mc-icon">🗳️</div>
+      <div class="mc-title">La Democràcia</div>
+      <div class="mc-desc">Principis democràtics, divisió de poders i partits polítics</div>
+      <div class="mc-status" id="ms-l1">Pendent</div>
+    </div>
+    <div class="module-card" style="--accent:#DA121A" onclick="go('l2')">
+      <div class="mc-icon">📜</div>
+      <div class="mc-title">La Constitució</div>
+      <div class="mc-desc">La llei fonamental d'Espanya: drets, deures i institucions</div>
+      <div class="mc-status" id="ms-l2">Pendent</div>
+    </div>
+    <div class="module-card" style="--accent:#1A7A4A" onclick="go('l3')">
+      <div class="mc-icon">🗺️</div>
+      <div class="mc-title">L'Organització Territorial</div>
+      <div class="mc-desc">Municipis, províncies i comunitats autònomes d'Espanya</div>
+      <div class="mc-status" id="ms-l3">Pendent</div>
+    </div>
+    <div class="module-card" style="--accent:#FCDD09" onclick="go('l4')">
+      <div class="mc-icon">🌟</div>
+      <div class="mc-title">Catalunya</div>
+      <div class="mc-desc">Institucions de la Generalitat, Estatut i símbols</div>
+      <div class="mc-status" id="ms-l4">Pendent</div>
+    </div>
+    <div class="module-card" style="--accent:#003399" onclick="go('l5')">
+      <div class="mc-icon">🇪🇺</div>
+      <div class="mc-title">La Unió Europea</div>
+      <div class="mc-desc">Institucions europees, valors i la repercussió en el nostre entorn</div>
+      <div class="mc-status" id="ms-l5">Pendent</div>
+    </div>
+    <div class="module-card" style="--accent:#E67E22" onclick="go('quiz')">
+      <div class="mc-icon">🎮</div>
+      <div class="mc-title">Joc i Activitats</div>
+      <div class="mc-desc">Test, sopa de lletres i joc de relacionar conceptes</div>
+      <div class="mc-status" id="ms-quiz">Activitat</div>
+    </div>
+  </div>
+</div>
+
+<!-- ════ L1: DEMOCRÀCIA ════ -->
+<div class="screen" id="screen-l1">
+  <div class="lesson-hdr" style="--accent:#1B4F8A">
+    <div class="lesson-hdr-icon">🗳️</div>
+    <div>
+      <h2>La Democràcia</h2>
+      <p>Saber: <em>«Identificació dels fonaments i principis per a l'organització política i gestió del territori»</em> — Decret 175/2022</p>
+    </div>
+  </div>
+
+  <div class="source-box">
+    <span class="sb-icon">📋</span>
+    <p><strong>Bloc Alfabetització Cívica · 5è-6è:</strong> "Reconeixement de l'organització política, les principals entitats polítiques i administratives de l'entorn local, autonòmic i nacional a l'Estat espanyol i els sistemes de representació i de participació política, per promoure i protegir els drets civils i polítics." (Decret 175/2022, DOGC 8762)</p>
+  </div>
+
+  <div class="content-card" style="--accent:#1B4F8A">
+    <h3>🌍 Què és la Democràcia?</h3>
+    <p><strong>Democràcia</strong> és una paraula grega (<em>demos</em> = poble, <em>kratos</em> = govern) que significa <strong>«govern del poble»</strong>. En una democràcia, les decisions no les pren una sola persona: les prenen tots els ciutadans a través dels seus representants escollits en eleccions lliures.</p>
+
+    <div class="callout blue">
+      <span class="cl-icon">💡</span>
+      <p>A Espanya, tothom major de 18 anys té dret a votar. El vot és igual per a tothom: el teu vot val igual que el d'un president d'empresa o el d'un metge. Això és la igualtat democràtica.</p>
+    </div>
+
+    <h3 style="margin-top:18px">🏅 Els 6 Principis Fonamentals</h3>
+    <div class="info-grid">
+      <div class="info-tile" style="background:#EEF2FF">
+        <div class="it-icon">⚖️</div>
+        <h4 style="color:#3730A3">Igualtat</h4>
+        <p>Totes les persones tenen els mateixos drets sense distinció de sexe, religió o opinió política</p>
+      </div>
+      <div class="info-tile" style="background:#FFF7ED">
+        <div class="it-icon">📢</div>
+        <h4 style="color:#C2410C">Participació Política</h4>
+        <p>Els ciutadans elegeixen els seus representants en eleccions periòdiques i lliures</p>
+      </div>
+      <div class="info-tile" style="background:#F0FDF4">
+        <div class="it-icon">📋</div>
+        <h4 style="color:#166534">Valor de les Lleis</h4>
+        <p>Les lleis protegeixen tothom per igual i tots els ciutadans estan obligats a complir-les</p>
+      </div>
+      <div class="info-tile" style="background:#FFFBEB">
+        <div class="it-icon">🕊️</div>
+        <h4 style="color:#854D0E">Pluralitat Política</h4>
+        <p>Es respecten les diverses opinions i ideologies polítiques que coexisteixen a la societat</p>
+      </div>
+      <div class="info-tile" style="background:#FDF4FF">
+        <div class="it-icon">👑</div>
+        <h4 style="color:#86198F">Sobirania Nacional</h4>
+        <p>El poder pertany als ciutadans, que l'exerceixen escollint lliurement els seus representants</p>
+      </div>
+      <div class="info-tile" style="background:#EFF6FF">
+        <div class="it-icon">🔍</div>
+        <h4 style="color:#1D4ED8">Control del Poder</h4>
+        <p>Els governs han de retre comptes als ciutadans i actuar de manera transparent</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-card" style="--accent:#E67E22">
+    <h3>⚡ La Divisió de Poders</h3>
+    <p>Per evitar que una persona o grup acumuli tot el poder i en faci un ús abusiu, en les democràcies el poder es divideix en <strong>tres poders independents</strong> entre si. Aquesta idea va ser formulada pel filòsof <em>Montesquieu</em> al segle XVIII.</p>
+
+    <div class="three-col">
+      <div class="power-box" style="background:linear-gradient(135deg,#DBEAFE,#BFDBFE)">
+        <div class="pb-icon">📝</div>
+        <h4 style="color:#1E40AF">Poder Legislatiu</h4>
+        <p>Elabora i aprova les <strong>lleis</strong>. A Espanya el porta el <em>Parlament (Corts Generals)</em>; a Catalunya, el <em>Parlament de Catalunya</em>.</p>
+      </div>
+      <div class="power-box" style="background:linear-gradient(135deg,#DCFCE7,#BBF7D0)">
+        <div class="pb-icon">🏛️</div>
+        <h4 style="color:#166534">Poder Executiu</h4>
+        <p>Fa complir les lleis i <strong>governa</strong>. A Espanya: el <em>Govern</em>; a Catalunya: el <em>Govern de la Generalitat</em>.</p>
+      </div>
+      <div class="power-box" style="background:linear-gradient(135deg,#FEF9C3,#FDE68A)">
+        <div class="pb-icon">⚖️</div>
+        <h4 style="color:#78350F">Poder Judicial</h4>
+        <p>Administra <strong>justícia</strong> de forma independent. El porten els tribunals i jutjats.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-card" style="--accent:#6C3483">
+    <h3>🎯 Els Partits Polítics i les Eleccions</h3>
+    <p>Un <strong>partit polític</strong> és un grup de persones que comparteixen les mateixes idees sobre com governar i que es presenten a les eleccions amb un <em>programa electoral</em>.</p>
+
+    <div class="callout yellow">
+      <span class="cl-icon">🗓️</span>
+      <p>A Espanya se celebren <strong>4 tipus d'eleccions</strong> segons el territori que governen les institucions escollides: municipals · autonòmiques · generals · europees.</p>
+    </div>
+
+    <div class="accordion">
+      <div class="acc-wrap">
+        <div class="acc-head" onclick="togAcc(this)">
+          <span class="ah-left">🏘️ Eleccions Municipals</span><span class="acc-arrow">▼</span>
+        </div>
+        <div class="acc-body"><div class="acc-body-inner">Elegeixen els <strong>regidors i l'alcalde</strong> de cada municipi. Qualsevol major de 18 anys hi pot votar. Es fan cada 4 anys.</div></div>
+      </div>
+      <div class="acc-wrap">
+        <div class="acc-head" onclick="togAcc(this)">
+          <span class="ah-left">🌍 Eleccions Autonòmiques</span><span class="acc-arrow">▼</span>
+        </div>
+        <div class="acc-body"><div class="acc-body-inner">Elegeixen el <strong>Parlament de Catalunya</strong> (135 diputats). Estos diputats elegiran el <strong>President de la Generalitat</strong>. Es fan cada 4 anys.</div></div>
+      </div>
+      <div class="acc-wrap">
+        <div class="acc-head" onclick="togAcc(this)">
+          <span class="ah-left">🇪🇸 Eleccions Generals</span><span class="acc-arrow">▼</span>
+        </div>
+        <div class="acc-body"><div class="acc-body-inner">Elegeixen les <strong>Corts Generals</strong>: el Congrés dels Diputats i el Senat. El Congrés investirà el <strong>President del Govern d'Espanya</strong>.</div></div>
+      </div>
+      <div class="acc-wrap">
+        <div class="acc-head" onclick="togAcc(this)">
+          <span class="ah-left">🇪🇺 Eleccions Europees</span><span class="acc-arrow">▼</span>
+        </div>
+        <div class="acc-body"><div class="acc-body-inner">Elegeixen els <strong>eurodiputats</strong> al Parlament Europeu. Tots els ciutadans de la UE poden votar. Es fan cada 5 anys.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="done-banner" id="db-l1">
+    <div class="db-icon">🎉</div>
+    <h3>Lliçó completada! +10 ⭐</h3>
+    <p>Ja coneixes els fonaments de la democràcia. Ara anem a la Constitució!</p>
+  </div>
+
+  <div class="lesson-nav">
+    <button class="btn-nav btn-prev" onclick="go('home')">← Inici</button>
+    <button class="btn-nav btn-next" onclick="doneLesson(1)">La Constitució →</button>
+  </div>
+</div>
+
+<!-- ════ L2: CONSTITUCIÓ ════ -->
+<div class="screen" id="screen-l2">
+  <div class="lesson-hdr" style="--accent:#DA121A">
+    <div class="lesson-hdr-icon">📜</div>
+    <div>
+      <h2>La Constitució Espanyola</h2>
+      <p>Saber: <em>«Anàlisi multicausal del procés d'instauració de la democràcia, amb l'aprovació de la Constitució de 1978»</em> — Decret 175/2022</p>
+    </div>
+  </div>
+
+  <div class="source-box">
+    <span class="sb-icon">📋</span>
+    <p><strong>Bloc "Lliçons del Passat" · 5è-6è:</strong> "Anàlisi multicausal del procés d'instauració de la democràcia de l'Estat espanyol, amb l'aprovació de la Constitució de 1978, per entendre les fórmules per a la participació de la ciutadania en la vida pública." (Decret 175/2022, DOGC 8762, p. 80)</p>
+  </div>
+
+  <div class="content-card" style="--accent:#DA121A">
+    <h3>📜 Què és la Constitució?</h3>
+    <p>La <strong>Constitució</strong> és la llei fonamental d'Espanya — la <em>norma suprema</em> que és per sobre de totes les altres lleis. Va ser aprovada el <strong>6 de desembre de 1978</strong> per referèndum, després de la Transició democràtica que va succeir la dictadura franquista.</p>
+
+    <div class="callout red">
+      <span class="cl-icon">🗓️</span>
+      <p>El 6 de desembre se celebra el <strong>Dia de la Constitució</strong>. Quan es va votar el 1978, Espanya passava d'una dictadura a una democràcia: era un moment molt important per a la història del nostre país.</p>
+    </div>
+
+    <p>La Constitució estableix que Espanya és un <strong>Estat social i democràtic de Dret</strong> que defensa la <em>llibertat, la justícia, la igualtat i el pluralisme polític</em>. La forma política de l'Estat és la <strong>Monarquia Parlamentària</strong>.</p>
+  </div>
+
+  <div class="content-card" style="--accent:#1B4F8A">
+    <h3>✅ Drets i 📋 Deures dels Ciutadans</h3>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px">
+      <div>
+        <div class="callout green" style="margin:0">
+          <span class="cl-icon">✅</span>
+          <div>
+            <p style="margin-bottom:6px"><strong>Drets fonamentals:</strong></p>
+            <p style="font-weight:600">Dret a la vida · Educació · Sanitat · Habitatge · Llibertat religiosa · Igualtat davant la llei · Llibertat d'expressió · Participació política</p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="callout yellow" style="margin:0">
+          <span class="cl-icon">📋</span>
+          <div>
+            <p style="margin-bottom:6px"><strong>Deures constitucionals:</strong></p>
+            <p style="font-weight:600">Respectar la llei · Pagar impostos · Participar en la vida pública · Ajudar persones en risc</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-card" style="--accent:#F59E0B">
+    <h3>👑 Les Institucions de l'Estat Espanyol</h3>
+    <p>La Constitució organitza el poder en tres grans institucions, cadascuna corresponent a un dels tres poders:</p>
+
+    <div class="info-grid">
+      <div class="info-tile" style="background:#FFFBEB;border:2px solid #FCD34D">
+        <div class="it-icon">👑</div>
+        <h4 style="color:#78350F">El Rei (Cap d'Estat)</h4>
+        <p>Felipe VI representa Espanya a l'estranger i és cap de les Forces Armades. No governa. La monarquia és hereditària: la successora és la Princesa Leonor.</p>
+      </div>
+      <div class="info-tile" style="background:#DBEAFE;border:2px solid #93C5FD">
+        <div class="it-icon">🏛️</div>
+        <h4 style="color:#1E40AF">El Govern (Poder Executiu)</h4>
+        <p>Dirigit pel President del Govern. Elabora els pressupostos de l'Estat i proposa lleis. Seu al Palau de la Moncloa.</p>
+      </div>
+      <div class="info-tile" style="background:#DCFCE7;border:2px solid #86EFAC">
+        <div class="it-icon">📝</div>
+        <h4 style="color:#166534">Les Corts Generals (Poder Legislatiu)</h4>
+        <p><strong>Congrés dels Diputats</strong> (350 diputats, tria el President) + <strong>Senat</strong> (representació territorial). Elaboren les lleis.</p>
+      </div>
+      <div class="info-tile" style="background:#F5F3FF;border:2px solid #DDD6FE">
+        <div class="it-icon">⚖️</div>
+        <h4 style="color:#5B21B6">El Poder Judicial</h4>
+        <p><strong>Tribunal Suprem</strong> (el més alt). <strong>Tribunal Constitucional</strong>: vigila que totes les lleis respectin la Constitució.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="done-banner" id="db-l2">
+    <div class="db-icon">🌟</div>
+    <h3>Molt bé! Lliçó completada! +10 ⭐</h3>
+    <p>Ja coneixes la Constitució. Ara aprenem com s'organitza el territori!</p>
+  </div>
+
+  <div class="lesson-nav">
+    <button class="btn-nav btn-prev" onclick="go('l1')">← Democràcia</button>
+    <button class="btn-nav btn-next" onclick="doneLesson(2)">El Territori →</button>
+  </div>
+</div>
+
+<!-- ════ L3: TERRITORI ════ -->
+<div class="screen" id="screen-l3">
+  <div class="lesson-hdr" style="--accent:#1A7A4A">
+    <div class="lesson-hdr-icon">🗺️</div>
+    <div>
+      <h2>L'Organització Territorial d'Espanya</h2>
+      <p>Saber: <em>«L'organització territorial de Catalunya, Espanya i Europa»</em> — Decret 175/2022</p>
+    </div>
+  </div>
+
+  <div class="source-box">
+    <span class="sb-icon">📋</span>
+    <p><strong>Bloc "Reptes del Món Actual" · 5è-6è:</strong> "L'organització territorial de Catalunya, Espanya i Europa, estudi de les variables que influeixen en l'ocupació i distribució de la població en l'espai." (Decret 175/2022, DOGC 8762, p. 79) · <strong>RD 157/2022 (BOE)</strong>: "Conocimiento de los aspectos fundamentales de las Ciencias Sociales, la Geografía, la Historia y la Cultura."</p>
+  </div>
+
+  <div class="content-card" style="--accent:#1A7A4A">
+    <h3>🏗️ Les Tres Divisions Territorials</h3>
+    <p>El territori d'Espanya s'organitza en <strong>tres nivells</strong>, com les capes d'una ceba: els municipis s'agrupen en províncies, i les províncies en comunitats autònomes.</p>
+
+    <div class="pyramid">
+      <div class="pyr-level" style="background:linear-gradient(135deg,#003399,#0055CC);color:white">
+        <div class="pl-icon">🌍</div>
+        <div>
+          <h4>Comunitats Autònomes</h4>
+          <p>Formades per una o diverses províncies. Amb competències pròpies.</p>
+        </div>
+        <div class="pl-badge">17 + 2 ciutats autònomes</div>
+      </div>
+      <div class="pyr-level" style="background:linear-gradient(135deg,#3E7FCC,#5B9FE0);color:white">
+        <div class="pl-icon">🗺️</div>
+        <div>
+          <h4>Províncies</h4>
+          <p>Conjunt de municipis propers que comparteixen territori.</p>
+        </div>
+        <div class="pl-badge">50 províncies</div>
+      </div>
+      <div class="pyr-level" style="background:linear-gradient(135deg,#1A7A4A,#27AE60);color:white">
+        <div class="pl-icon">🏘️</div>
+        <div>
+          <h4>Municipis</h4>
+          <p>La divisió territorial més petita. Gestionats pels ajuntaments.</p>
+        </div>
+        <div class="pl-badge">+8.000 municipis</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-card" style="--accent:#27AE60">
+    <h3>🏘️ Els Municipis</h3>
+    <p>Un <strong>municipi</strong> és la unitat territorial més petita d'Espanya. El govern de cada municipi és l'<strong>Ajuntament</strong>, format per l'alcalde/essa i els regidors.</p>
+
+    <div class="callout green">
+      <span class="cl-icon">🗳️</span>
+      <p>Els habitants majors de 18 anys elegeixen els <strong>regidors</strong> a les eleccions municipals. Posteriorment, els regidors elegeixen entre ells l'<strong>alcalde o alcaldessa</strong>.</p>
+    </div>
+
+    <p>Els ajuntaments presten serveis essencials als veïns: il·luminació i neteja dels carrers, recollida de residus, subministrament d'aigua potable, clavegueram, serveis socials i esportius.</p>
+  </div>
+
+  <div class="content-card" style="--accent:#3E7FCC">
+    <h3>🗺️ Les Províncies</h3>
+    <p>Una <strong>província</strong> és un conjunt de municipis propers. A Espanya hi ha <strong>50 províncies</strong>. El govern és la <strong>Diputació Provincial</strong>.</p>
+
+    <div class="callout blue">
+      <span class="cl-icon">🏝️</span>
+      <p>Als arxipèlags hi ha institucions insulars: <strong>Illes Canàries</strong> → Cabildos Insulars · <strong>Illes Balears</strong> → Consells Insulars. Catalunya té 4 províncies: Barcelona, Girona, Lleida i Tarragona.</p>
+    </div>
+  </div>
+
+  <div class="content-card" style="--accent:#003399">
+    <h3>🌍 Les Comunitats Autònomes</h3>
+    <p>Espanya s'organitza en <strong>17 comunitats autònomes</strong> i <strong>2 ciutats autònomes</strong> (Ceuta i Melilla). Cada comunitat té la seva pròpia llei fonamental: l'<strong>Estatut d'Autonomia</strong>, que defineix les seves competències i institucions.</p>
+
+    <div class="info-grid">
+      <div class="info-tile" style="background:#EEF2FF">
+        <div class="it-icon">📜</div>
+        <h4 style="color:#3730A3">Estatut d'Autonomia</h4>
+        <p>La norma bàsica de cada comunitat, per sota de la Constitució española</p>
+      </div>
+      <div class="info-tile" style="background:#F0FDF4">
+        <div class="it-icon">🗳️</div>
+        <h4 style="color:#166534">Eleccions Autonòmiques</h4>
+        <p>Cada 4 anys els ciutadans elegeixen el Parlament autonòmic</p>
+      </div>
+      <div class="info-tile" style="background:#FFF7ED">
+        <div class="it-icon">🏛️</div>
+        <h4 style="color:#C2410C">Institucions Autonòmiques</h4>
+        <p>Parlament · Govern · President/a de la Comunitat Autònoma</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="done-banner" id="db-l3">
+    <div class="db-icon">🗺️</div>
+    <h3>Fantàstic! Lliçó completada! +10 ⭐</h3>
+    <p>Ara aprenem sobre Catalunya en concret!</p>
+  </div>
+
+  <div class="lesson-nav">
+    <button class="btn-nav btn-prev" onclick="go('l2')">← Constitució</button>
+    <button class="btn-nav btn-next" onclick="doneLesson(3)">Catalunya →</button>
+  </div>
+</div>
+
+<!-- ════ L4: CATALUNYA ════ -->
+<div class="screen" id="screen-l4">
+  <div class="lesson-hdr" style="--accent:#DA121A;border-left-color:#DA121A">
+    <div class="lesson-hdr-icon">🌟</div>
+    <div>
+      <h2>Catalunya: La Nostra Comunitat Autònoma</h2>
+      <p>Saber: <em>«Identificació de l'estructura administrativa de l'Estat a partir de les principals institucions de l'entorn local, regional i nacional»</em> — Decret 175/2022</p>
+    </div>
+  </div>
+
+  <div class="source-box">
+    <span class="sb-icon">📋</span>
+    <p><strong>Bloc "Alfabetització Cívica" · 3r-4t (base) i 5è-6è (ampliació):</strong> "Identificació de l'estructura administrativa de l'Estat a partir de l'anàlisi de les principals institucions i entitats de l'entorn local, regional i nacional i els serveis que presten per entendre l'organització social." (Decret 175/2022) · L'Estatut d'Autonomia de Catalunya és el Decret <strong>6/2006</strong>, de 18 de juliol (BOE núm. 172).</p>
+  </div>
+
+  <div class="content-card" style="--accent:#DA121A">
+    <h3>📍 Catalunya: Dades Fonamentals</h3>
+    <div class="info-grid">
+      <div class="info-tile" style="background:#FEF2F2;border:2px solid #FCA5A5">
+        <div class="it-icon">🏙️</div>
+        <h4 style="color:#991B1B">Capital</h4>
+        <p>Barcelona és la capital de Catalunya i la segona ciutat més gran d'Espanya</p>
+      </div>
+      <div class="info-tile" style="background:#FFFBEB;border:2px solid #FCD34D">
+        <div class="it-icon">🗺️</div>
+        <h4 style="color:#78350F">4 Províncies</h4>
+        <p>Barcelona · Girona · Lleida · Tarragona</p>
+      </div>
+      <div class="info-tile" style="background:#F0FDF4;border:2px solid #86EFAC">
+        <div class="it-icon">🗣️</div>
+        <h4 style="color:#166534">Llengua</h4>
+        <p>El <strong>català</strong> i el <strong>castellà</strong> són cooficials a Catalunya (Estatut art. 6)</p>
+      </div>
+      <div class="info-tile" style="background:#EFF6FF;border:2px solid #93C5FD">
+        <div class="it-icon">🧩</div>
+        <h4 style="color:#1E40AF">Divisions Internes</h4>
+        <p>Catalunya es divideix en <strong>42 comarques</strong>, cadascuna amb el seu Consell Comarcal</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-card" style="--accent:#FCDD09">
+    <h3>📜 L'Estatut d'Autonomia de Catalunya</h3>
+    <p>L'<strong>Estatut d'Autonomia</strong> és la norma institucional bàsica de Catalunya, aprovada per les Corts Generals espanyoles. L'Estatut vigent és de <strong>2006</strong> (Llei orgànica 6/2006, de 19 de juliol).</p>
+
+    <div class="callout yellow">
+      <span class="cl-icon">📖</span>
+      <p>L'Estatut defineix les <strong>competències exclusives de la Generalitat</strong> (educació, sanitat, policia, habitatge...), les institucions de govern, els drets dels ciutadans catalans i els símbols nacionals de Catalunya.</p>
+    </div>
+  </div>
+
+  <div class="content-card" style="--accent:#003399">
+    <h3>🏛️ La Generalitat de Catalunya: Les Institucions</h3>
+    <p>La <strong>Generalitat de Catalunya</strong> és el sistema institucional que organitza l'autogovern de Catalunya. Inclou les tres institucions que exerceixen els tres poders:</p>
+
+    <div class="accordion">
+      <div class="acc-wrap">
+        <div class="acc-head" onclick="togAcc(this)">
+          <span class="ah-left">📝 El Parlament de Catalunya (Poder Legislatiu)</span><span class="acc-arrow">▼</span>
+        </div>
+        <div class="acc-body"><div class="acc-body-inner">
+          <p>És el <strong>poder legislatiu</strong> de Catalunya. Té <strong>135 diputats</strong> elegits per la ciutadania cada 4 anys. Elabora les lleis catalanes i controla el Govern de la Generalitat. Té seu al <em>Parc de la Ciutadella</em> de Barcelona.</p>
+        </div></div>
+      </div>
+      <div class="acc-wrap">
+        <div class="acc-head" onclick="togAcc(this)">
+          <span class="ah-left">👤 El President/a de la Generalitat</span><span class="acc-arrow">▼</span>
+        </div>
+        <div class="acc-body"><div class="acc-body-inner">
+          <p>És el cap del govern de Catalunya. L'elegeix el Parlament de Catalunya. Dirigeix la política de la Generalitat i representa Catalunya institucionalment. Resideix al <em>Palau de la Generalitat</em> de Barcelona.</p>
+        </div></div>
+      </div>
+      <div class="acc-wrap">
+        <div class="acc-head" onclick="togAcc(this)">
+          <span class="ah-left">🏛️ El Govern de la Generalitat (Poder Executiu)</span><span class="acc-arrow">▼</span>
+        </div>
+        <div class="acc-body"><div class="acc-body-inner">
+          <p>Exerceix el <strong>poder executiu</strong>. Format pel President/a i els <em>consellers i conselleres</em> (equivalents als ministres). Gestiona competències com <strong>educació, sanitat, policia (Mossos d'Esquadra), habitatge, transports</strong> i moltes més.</p>
+        </div></div>
+      </div>
+      <div class="acc-wrap">
+        <div class="acc-head" onclick="togAcc(this)">
+          <span class="ah-left">⚖️ El Tribunal Superior de Justícia de Catalunya (TSJC)</span><span class="acc-arrow">▼</span>
+        </div>
+        <div class="acc-body"><div class="acc-body-inner">
+          <p>Exerceix el <strong>poder judicial</strong> a Catalunya. És el tribunal d'última instància per als assumptes de dret català. Depèn del Tribunal Suprem d'Espanya.</p>
+        </div></div>
+      </div>
+      <div class="acc-wrap">
+        <div class="acc-head" onclick="togAcc(this)">
+          <span class="ah-left">🏘️ Ajuntaments i Consells Comarcals</span><span class="acc-arrow">▼</span>
+        </div>
+        <div class="acc-body"><div class="acc-body-inner">
+          <p>Els <strong>ajuntaments</strong> gestionen els municipis (hi ha <strong>947 municipis</strong> a Catalunya). Els <strong>consells comarcals</strong> (un per cada una de les <strong>42 comarques</strong>) coordinen els serveis entre municipis propers.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-card" style="--accent:#DA121A">
+    <h3>🏅 Símbols Nacionals de Catalunya</h3>
+    <div class="info-grid">
+      <div class="info-tile" style="background:#FFFBEB">
+        <div class="it-icon">🚩</div>
+        <h4>La Senyera</h4>
+        <p>Quatre barres vermelles sobre fons groc. Un dels símbols heràldics més antics d'Europa.</p>
+      </div>
+      <div class="info-tile" style="background:#FEF2F2">
+        <div class="it-icon">🌹</div>
+        <h4>Sant Jordi</h4>
+        <p>Patró de Catalunya. El 23 d'abril: Diada de Sant Jordi, el dia del Llibre i la Rosa.</p>
+      </div>
+      <div class="info-tile" style="background:#ECFDF5">
+        <div class="it-icon">🎵</div>
+        <h4>Els Segadors</h4>
+        <p>L'himne oficial de Catalunya, adoptat formalment el 1993 per la Generalitat.</p>
+      </div>
+      <div class="info-tile" style="background:#EFF6FF">
+        <div class="it-icon">📅</div>
+        <h4>La Diada Nacional</h4>
+        <p>L'11 de setembre commemora la caiguda de Barcelona el 1714. Festa Nacional de Catalunya.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="done-banner" id="db-l4">
+    <div class="db-icon">🌹</div>
+    <h3>Excel·lent! Lliçó completada! +10 ⭐</h3>
+    <p>Ara aprenem sobre la Unió Europea!</p>
+  </div>
+
+  <div class="lesson-nav">
+    <button class="btn-nav btn-prev" onclick="go('l3')">← Territori</button>
+    <button class="btn-nav btn-next" onclick="doneLesson(4)">La Unió Europea →</button>
+  </div>
+</div>
+
+<!-- ════ L5: UNIÓ EUROPEA ════ -->
+<div class="screen" id="screen-l5">
+  <div class="lesson-hdr" style="--accent:#003399">
+    <div class="lesson-hdr-icon">🇪🇺</div>
+    <div>
+      <h2>La Unió Europea</h2>
+      <p>Saber: <em>«Distinció de les principals institucions de la UE, dels seus valors i funcions, i la repercussió en l'entorn»</em> — Decret 175/2022</p>
+    </div>
+  </div>
+
+  <div class="source-box">
+    <span class="sb-icon">📋</span>
+    <p><strong>Bloc "Alfabetització Cívica" · 5è-6è:</strong> "Distinció de les principals institucions de l'Estat espanyol i de la Unió Europea, dels seus valors i de les seves funcions, els seus àmbits d'acció i la seva repercussió en l'entorn, en la cohesió social i en els valors de cultura de la pau." (Decret 175/2022, DOGC 8762, p. 80)</p>
+  </div>
+
+  <div class="content-card" style="--accent:#003399">
+    <h3>🇪🇺 Què és la Unió Europea?</h3>
+    <p>La <strong>Unió Europea (UE)</strong> és una organització internacional formada per <strong>27 països europeus</strong> que cooperen en àmbits polítics, econòmics i socials. Espanya en va ser membre des de l'<strong>1 de gener de 1986</strong>.</p>
+
+    <div class="callout blue">
+      <span class="cl-icon">🌟</span>
+      <p>Els Estats membres continuen sent independents, però cedeixen part dels seus poders per guanyar més influència en el món. L'objectiu és defensar la <strong>pau, la democràcia i el benestar</strong> dels ciutadans europeus.</p>
+    </div>
+  </div>
+
+  <div class="content-card" style="--accent:#FFD700">
+    <h3>🏛️ Les Institucions Principals de la UE</h3>
+    <div class="eu-row">
+      <div class="eu-tile">
+        <div class="eu-icon">👥</div>
+        <h4>Consell Europeu</h4>
+        <p>Marca les grans línies polítiques. Format pels caps d'Estat o de Govern dels 27 països.</p>
+      </div>
+      <div class="eu-tile">
+        <div class="eu-icon">⚙️</div>
+        <h4>Comissió Europea</h4>
+        <p>El "govern" de la UE: administra i representa els interessos europeus. Un comissari per país.</p>
+      </div>
+      <div class="eu-tile">
+        <div class="eu-icon">🗳️</div>
+        <h4>Parlament Europeu</h4>
+        <p>Representa els ciutadans. Els eurodiputats s'elegeixen cada 5 anys. Té funcions legislatives.</p>
+      </div>
+      <div class="eu-tile">
+        <div class="eu-icon">🏦</div>
+        <h4>Banc Central Europeu</h4>
+        <p>Gestiona l'euro, la moneda única. Des del 2002, 20 països de la UE usen l'euro.</p>
+      </div>
+      <div class="eu-tile">
+        <div class="eu-icon">⚖️</div>
+        <h4>Tribunal de Justícia</h4>
+        <p>Vetlla per l'aplicació del dret europeu i resol conflictes entre estats membres.</p>
+      </div>
+      <div class="eu-tile">
+        <div class="eu-icon">💰</div>
+        <h4>Tribunal de Comptes</h4>
+        <p>Controla la bona gestió dels fons econòmics de la Unió Europea.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-card" style="--accent:#1A7A4A">
+    <h3>✅ Avantatges per als Ciutadans de la UE</h3>
+    <div class="info-grid">
+      <div class="info-tile" style="background:#EFF6FF">
+        <div class="it-icon">🛂</div>
+        <h4 style="color:#1E40AF">Lliure Circulació</h4>
+        <p>Podem viure, estudiar i treballar en qualsevol dels 27 països de la UE sense visat</p>
+      </div>
+      <div class="info-tile" style="background:#ECFDF5">
+        <div class="it-icon">💶</div>
+        <h4 style="color:#166534">L'Euro</h4>
+        <p>Una moneda única facilita el comerç i els viatges (la UE, però, no obliga a usar-lo)</p>
+      </div>
+      <div class="info-tile" style="background:#FFF7ED">
+        <div class="it-icon">🤝</div>
+        <h4 style="color:#C2410C">Fons de Solidaritat</h4>
+        <p>Els països rics transfereixen recursos a regions menys desenvolupades per reduir les desigualtats</p>
+      </div>
+      <div class="info-tile" style="background:#FDF4FF">
+        <div class="it-icon">🕊️</div>
+        <h4 style="color:#6B21A8">Pau i Democràcia</h4>
+        <p>La UE va néixer per garantir la pau a Europa i promoure els drets humans</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="done-banner" id="db-l5">
+    <div class="db-icon">🇪🇺</div>
+    <h3>Increïble! Has acabat totes les lliçons! +10 ⭐</h3>
+    <p>Ara posa tot el que has après a prova amb el joc!</p>
+  </div>
+
+  <div class="lesson-nav">
+    <button class="btn-nav btn-prev" onclick="go('l4')">← Catalunya</button>
+    <button class="btn-nav btn-play" onclick="doneLesson(5)">🎮 Anem al Joc!</button>
+  </div>
+</div>
+
+<!-- ════ QUIZ ════ -->
+<div class="screen" id="screen-quiz">
+  <div id="quiz-intro">
+    <div class="quiz-wrap" id="quiz-intro-inner">
+      <div class="qi-icon">🎮</div>
+      <div class="qi-title">Joc d'Aprenentatge</div>
+      <div class="qi-sub">Tria una activitat i demostra el que has après. Guanya estrelles!</div>
+      <div class="game-cards">
+        <button class="game-card" style="background:linear-gradient(135deg,#0B2545,#1B4F8A);color:white" onclick="startMode('test')">
+          <div class="gc-icon">🧠</div>
+          <h4>Test de Preguntes</h4>
+          <p>10 preguntes variades sobre tots els temes</p>
+        </button>
+        <button class="game-card" style="background:linear-gradient(135deg,#E67E22,#F39C12);color:white" onclick="startMode('sopa')">
+          <div class="gc-icon">🔍</div>
+          <h4>Sopa de Lletres</h4>
+          <p>Troba les paraules clau amagades!</p>
+        </button>
+        <button class="game-card" style="background:linear-gradient(135deg,#6C3483,#9B59B6);color:white" onclick="startMode('match')">
+          <div class="gc-icon">🎯</div>
+          <h4>Relaciona!</h4>
+          <p>Uneix cada concepte amb la seva definició</p>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TEST -->
+  <div id="test-game" style="display:none">
+    <div class="quiz-wrap">
+      <div class="q-progress" id="q-dots"></div>
+      <div id="q-area"></div>
+      <div class="feedback" id="q-feedback"></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+        <button class="btn-check" id="btn-check" onclick="checkQ()">✅ Comprovar</button>
+        <button class="btn-nxtq" id="btn-nxt" onclick="nextQ()">Següent ➡️</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SOPA DE LLETRES -->
+  <div id="sopa-game" style="display:none">
+    <div class="quiz-wrap">
+      <h3 style="font-family:'Baloo 2',cursive;color:var(--blau-fosc);margin-bottom:6px">🔍 Sopa de Lletres Democràtica</h3>
+      <p style="color:var(--text-suau);font-size:0.84rem;margin-bottom:14px">Clica la primera lletra i després l'última de cada paraula per seleccionar-la.</p>
+      <div class="ws-grid-wrap"><div id="ws-grid" class="ws-grid"></div></div>
+      <div class="word-chips" id="ws-chips"></div>
+      <div id="ws-done" style="display:none;margin-top:16px">
+        <div class="done-banner" style="display:block">
+          <div class="db-icon">🎉</div>
+          <h3>Totes les paraules trobades! +15 ⭐</h3>
+          <p>Has demostrat que coneixes el vocabulari clau!</p>
+        </div>
+        <button class="btn-nav btn-prev" onclick="backToIntro()" style="margin-top:12px">← Altres Jocs</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MATCHING -->
+  <div id="match-game" style="display:none">
+    <div class="quiz-wrap">
+      <h3 style="font-family:'Baloo 2',cursive;color:var(--blau-fosc);margin-bottom:6px">🎯 Relaciona els Conceptes</h3>
+      <p style="color:var(--text-suau);font-size:0.84rem;margin-bottom:16px">Arrossega (o toca) cada concepte i clica la definició correcta.</p>
+      <div class="match-grid" id="match-area"></div>
+      <div id="match-done" style="display:none;margin-top:16px">
+        <div class="done-banner" style="display:block">
+          <div class="db-icon">🏆</div>
+          <h3>Tots els conceptes relacionats! +15 ⭐</h3>
+          <p>Perfecte! Domines el vocabulari polític!</p>
+        </div>
+        <button class="btn-nav btn-prev" onclick="backToIntro()" style="margin-top:12px">← Altres Jocs</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESULTS -->
+  <div id="test-results" style="display:none">
+    <div class="quiz-wrap results-inner">
+      <div class="res-trophy" id="r-trophy">🏆</div>
+      <div class="res-title" id="r-title">Excel·lent!</div>
+      <div class="res-score">Has encertat <strong id="r-num">0</strong> de <strong id="r-tot">10</strong> preguntes</div>
+      <div class="res-stars" id="r-stars">⭐⭐⭐</div>
+      <div class="res-bar-wrap"><div class="res-bar" id="r-bar" style="width:0%"></div></div>
+      <div class="res-btns">
+        <button class="res-btn rb-retry" onclick="startMode('test')">🔄 Tornar a Intentar</button>
+        <button class="res-btn rb-games" onclick="backToIntro()">🎮 Altres Jocs</button>
+        <button class="res-btn rb-home" onclick="go('home')">🏠 Inici</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div><!-- /main -->
+
+<script src="main.js"></script>
+</body>
+</html>
